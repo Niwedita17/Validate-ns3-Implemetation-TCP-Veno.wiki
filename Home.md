@@ -34,7 +34,7 @@ Doc Link: https://docs.google.com/document/d/1xPKHRcRl1l925H0kquc0uz7s3Fuut01iTU
 * Checked the method to detect packet loss in tcp-veno implementation in ns3.
 * Checked the method to update ssthresh in tcp-veno implementation in ns3.
 
-### Week 7 (April 27-May 2, 2020)
+### Week 8 (April 27-May 2, 2020)
 * Created .cc file (/home/ns3dce/dce-linux-dev/source/ns-3-dce/example) for compare tcp-veno implementation in ns3 and linux.
 * Added the code for dumbbell topology.
 
