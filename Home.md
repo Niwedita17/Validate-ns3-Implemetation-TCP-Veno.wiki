@@ -10,7 +10,7 @@ Doc Link: https://docs.google.com/document/d/1xPKHRcRl1l925H0kquc0uz7s3Fuut01iTU
 * Gone through the ns3 implementation of TCP veno.
 
 
-### Week 3 (March 6-12, 2020)
+### Week 3 (March 20-27, 2020)
 * Modified ns-3 examples.
 * Checked all the parameters to be tested in the source code.
 
