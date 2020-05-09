@@ -1,9 +1,44 @@
 # This is a Wiki for Assignment #14 in CO365
 ## Weekly Progress
 ### Week 1 (March 6-12, 2020)
-* Read the paper and related resources.
+* Consulted the course instructor for induction.
+* Read the paper and prepared list of important parameters individually.
+
+### Week 2 (March 12-17, 2020)
 * Prepared a list of important parameters individually.
 Doc Link: https://docs.google.com/document/d/1xPKHRcRl1l925H0kquc0uz7s3Fuut01iTUPOia4l1VQ/edit?ts=5e6bc93e
+* Gone through the ns3 implementation of TCP veno.
+
+
+### Week 3 (March 6-12, 2020)
+* Modified ns-3 examples.
+* Checked all the parameters to be tested in the source code.
+
+### Week 4 (March 28- April 3, 2020)
+* Installed docker
+* Read the docker documentation for basic understanding.
+* Pulled the docker container.
+
+### Week 5 (April 6-11, 2020)
+* Checked ns3 and dce installed in docker container.
+* Ran test cases of ns3.
+* Checked the source code of ns3 and dce.
+
+### Week 6 (April 13-18, 2020)
+* Checked the cwnd calculation in the source code.
+* Checked the method to calculate N (N=Actual*(RTT-BaseRTT)=Diff*BaseRTT) in the source code
+* Checked the method to update baseRTT in source code.
+
+### Week 7 (April 20-25, 2020)
+* Checked the method to compare N & ß value and update cwnd in source code.
+* Checked the method to detect packet loss in tcp-veno implementation in ns3.
+* Checked the method to update ssthresh in tcp-veno implementation in ns3.
+
+### Week 7 (April 27-May 2, 2020)
+* Created .cc file (/home/ns3dce/dce-linux-dev/source/ns-3-dce/example) for compare tcp-veno implementation in ns3 and linux.
+* Added the code for dumbbell topology.
+
+
 ## Summary
 
 ### List of files modified:
