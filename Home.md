@@ -35,12 +35,12 @@ Doc Link: https://docs.google.com/document/d/1xPKHRcRl1l925H0kquc0uz7s3Fuut01iTU
 * Checked the method to update ssthresh in tcp-veno implementation in ns3.
 
 ### Week 8 (April 27-May 2, 2020)
-* Created .cc file (/home/ns3dce/dce-linux-dev/source/ns-3-dce/example) for compare tcp-veno implementation in ns3 and linux.
+* Created .cc file (container_id:/home/ns3dce/dce-linux-dev/source/ns-3-dce/example) for compare tcp-veno implementation in ns3 and linux.
 * Added the code for dumbbell topology.
 
 ### Week 9 (May 4-9, 2020)
-* Added the linux and ns3 plot-scripts.
-* Added the parse code to obtain plots for linux.
+* Added the linux and ns3 plot-scripts (container_id:/home/ns3dce/dce-linux-dev/source/ns-3-dce)
+* Added the parse code to obtain plots for Linux (container_id:/home/ns3dce/dce-linux-dev/source/ns-3-dce/utils)
 
 ### Week 10 (May 11-15)
 * Compared the plots obtained as a result.
@@ -48,10 +48,11 @@ Doc Link: https://docs.google.com/document/d/1xPKHRcRl1l925H0kquc0uz7s3Fuut01iTU
 ## Summary
 
 ### List of files modified:
-* wscript
+* wscript (container_id:/home/ns3dce/dce-linux-dev/source/ns-3-dce/wscript)
 
 ### List of files added:
-* linuxPlotScripts (/home/ns3dce/dce-linux-dev/source/ns-3-dce)
-* ns3PlotScripts (/home/ns3dce/dce-linux-dev/source/ns-3-dce)
-* dce-gfc-dumbbell.cc (/home/ns3dce/dce-linux-dev/source/ns-3-dce/example)
-* parse_cwnd.py (/home/ns3dce/dce-linux-dev/source/ns-3-dce/utils)
+* linuxPlotScripts (container_id:/home/ns3dce/dce-linux-dev/source/ns-3-dce)
+* ns3PlotScripts (container_id:/home/ns3dce/dce-linux-dev/source/ns-3-dce)
+* dce-gfc-dumbbell.cc (container_id:/home/ns3dce/dce-linux-dev/source/ns-3-dce/example)
+* parse_cwnd.py (container_id:/home/ns3dce/dce-linux-dev/source/ns-3-dce/utils)
+* gtk-config-store.h (container_id:/home/ns3dce/dce-linux-dev/source/ns-3-dce/build/include)
