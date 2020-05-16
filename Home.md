@@ -38,9 +38,20 @@ Doc Link: https://docs.google.com/document/d/1xPKHRcRl1l925H0kquc0uz7s3Fuut01iTU
 * Created .cc file (/home/ns3dce/dce-linux-dev/source/ns-3-dce/example) for compare tcp-veno implementation in ns3 and linux.
 * Added the code for dumbbell topology.
 
+### Week 9 (May 4-9, 2020)
+* Added the linux and ns3 plot-scripts.
+* Added the parse code to obtain plots for linux.
+
+### Week 10 (May 11-15)
+* Compared the plots obtained as a result.
 
 ## Summary
 
 ### List of files modified:
+* wscript
 
 ### List of files added:
+* linuxPlotScripts (/home/ns3dce/dce-linux-dev/source/ns-3-dce)
+* ns3PlotScripts (/home/ns3dce/dce-linux-dev/source/ns-3-dce)
+* dce-gfc-dumbbell.cc (/home/ns3dce/dce-linux-dev/source/ns-3-dce/example)
+* parse_cwnd.py (/home/ns3dce/dce-linux-dev/source/ns-3-dce/utils)
